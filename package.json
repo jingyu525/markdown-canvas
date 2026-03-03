@@ -1,6 +1,6 @@
 {
   "name": "@jingyu525/markdown-canvas",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Convert markdown files to beautiful HTML pages for Canvas display or browser viewing",
   "keywords": [
     "markdown",
